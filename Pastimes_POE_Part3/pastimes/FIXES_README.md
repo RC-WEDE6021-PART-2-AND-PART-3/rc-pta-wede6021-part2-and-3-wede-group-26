@@ -1,5 +1,7 @@
 # Pastimes – Bug Fixes & Rubric-Gap Patches
 
+VIDEO PRESENTATION LINK: https://youtu.be/n6mP4joVrk8 
+
 This file documents everything that was changed from the originally submitted version, why, and a couple of judgment calls you may want to weigh in on before final submission.
 
 ## 🔴 Critical bug fixed: marketplace.php crashed (HTTP 500)
