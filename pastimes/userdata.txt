@@ -1,0 +1,7 @@
+John Doe,john.doe@abc.co.za,johndoe,29ef52e7563626a96cea7f4b4085c124,buyer
+Jane Smith,jane.smith@gmail.com,janesmith,29ef52e7563626a96cea7f4b4085c124,buyer
+Michael Johnson,m.johnson@outlook.com,mikejohn,29ef52e7563626a96cea7f4b4085c124,buyer
+Sarah Williams,sarah.w@yahoo.com,sarahw,29ef52e7563626a96cea7f4b4085c124,buyer
+David Brown,david.brown@webmail.co.za,davidb,29ef52e7563626a96cea7f4b4085c124,buyer
+Thabo Nkosi,thabo.nkosi@gmail.com,thabonkosi,29ef52e7563626a96cea7f4b4085c124,buyer
+Zanele Mokoena,zanele.m@abc.co.za,zanelem,29ef52e7563626a96cea7f4b4085c124,buyer
